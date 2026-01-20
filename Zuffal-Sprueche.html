@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+  <link rel="stylesheet" href="Zufall-Sprueche.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Kalnia+Glaze:wght@100..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Winky+Rough:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="alles-in-die-mitte">
+  <h1>
+    Zufall Spruch Genarator
+  </h1>
+    <div id="papier">
+  <p id="spruch-feld"></p>
+    </div>
+    <img src='glückskeks.jpeg'>
+  <button id="button">Hier Drücken</button>
+  </div>
+  
+  
+  
+  
+  <script>
+  
+  let spruchFeld = document.querySelector('#spruch-feld');
+  let button = document.querySelector('#button')
+  button.addEventListener('click',buttonFunction);
+ function buttonFunction(){
+    let sprueche = ['Kein Pilz ist klein genug, um nicht auch ein Glückspilz zu sein',
+   'Tu zuerst das Notwendige, dann das Mögliche, und plötzlich schaffst du das Unmögliche',
+   'Worte werden nicht durch Bücher erschöpft; Gedanken werden nicht durch Worte erschöpft',
+   'Ich selbst nur kann mich motivieren',
+   'Mut, das ist ganz sicher, gehört am notwendigsten von allen menschlichen Eigenschaften zum Glück',
+   'Es ist eine alte Verkehrtheit, die Motive unserer Handlungen im Kopfe, statt im Herzen zu suchen',
+   'Große Erwartungen zurechtfertigen, ist der sicherste Sporn eines edlen Gemütz',
+   'Wie oft verglimmen die gewaltigsten Kräfte, weil kein Wind sie anbläst!',
+   'Jeder Mensch braucht Motivation, um handeln zu können',
+   'Was durch einen andern schaffst, du hast es selbst getan',
+   'Die Worte sind gut, sie sind aber nicht das Beste. Das Beste wird nicht deutlich durch Worte. Der Geist, aus dem wir handeln, ist das Höchste'
+   ];
+   let zufallZahl=Math.floor(Math.random()*10)+1;
+   
+   
+    
+  spruchFeld.innerHTML = sprueche[zufallZahl];
+   spruchFeld.style.padding = '20px';
+  }
+  
+ </script>
+</body>
+</html>
